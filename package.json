@@ -1,0 +1,40 @@
+{
+  "name": "agent-hq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A private chat room on your own computer where you talk to a team of AI agents that run on your own Claude Code.",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "ai-agents",
+    "chat",
+    "small-business",
+    "nextjs"
+  ],
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3000",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3000",
+    "demo": "node scripts/seed-demo.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
